@@ -3,19 +3,17 @@
 
 ## 依赖安装
 ```
-# 切换python2环境
-conda activate py27
+# 切换python2环境后执行
 pip install -r requirements.txt
-# 切换python3环境
-conda activate py38
+# 切换python3环境后执行
 pip install -r requirements3.txt
 ```
 
 ## 进行打包
 ```
-conda activate py27
+# 切换python2环境后执行
 sh rpm/build.sh executer
-conda activate py38
+# 切换python3环境后执行
 sh rpm/build.sh rpm_obd
 ```
 
